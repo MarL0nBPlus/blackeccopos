@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+body {
+  font-family: var(--font-avenir);
+}
+
+.avenir-bold {
+  font-family: var(--font-avenir-bold);
+}
+.inter {
+  font-family: var(--font-inter);
+}
+.swiper-button-prev,
+.swiper-button-next {
+  color: #635afb !important;
+  font-weight: 900;
+}
+
+
+
+
+
+
+
+
+
+.productSwiper2 {
+  height: 80%;
+  width: 100%;
+}
+
+.productSwiper {
+  height: 20%;
+  box-sizing: border-box;
+  padding: 10px 0;
+}
+
+.productSwiper .swiper-slide {
+  width: 25%;
+  height: 100%;
+  opacity: 0.4;
+}
+
+.productSwiper .swiper-slide-thumb-active {
+  opacity: 1;
+}
